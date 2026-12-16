@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Lock</string>
+    <string name="accessibility_desc">Bloquea la pantalla al tocar el widget sin desactivar la huella dactilar.</string>
+</resources>
